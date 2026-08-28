@@ -5,3 +5,8 @@ resource "terminal" "shell" {
   shell             = "/bin/bash"
   working_directory = "/root"
 }
+
+resource "service" "service" {
+  port   = 80
+  target = resource.container.workstation
+}

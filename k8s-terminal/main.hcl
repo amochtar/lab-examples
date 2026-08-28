@@ -20,15 +20,15 @@ resource "lab" "k8s_single_node" {
       title = "Kubernetes Cluster and Terminal Example"
 
       page "introduction" {
-        title       = "Introduction"
-        reference   = resource.page.introduction
-        layout = resource.layout.single_column
+        title     = "Introduction"
+        reference = resource.page.introduction
+        layout    = resource.layout.single_column
       }
 
       page "example" {
-        title       = "Interacting with the cluster"
-        reference   = resource.page.example
-        layout = resource.layout.two_column
+        title     = "Interacting with the cluster"
+        reference = resource.page.example
+        layout    = resource.layout.two_column
       }
     }
   }

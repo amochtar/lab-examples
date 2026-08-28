@@ -1,19 +1,21 @@
 resource "layout" "single_column" {
   column {
-    instructions {}
+    instructions {
+    }
   }
 }
 
 resource "layout" "two_column" {
   column {
     tab "terminal" {
-      title = "Terminal"
+      title  = "Terminal"
       target = resource.terminal.shell
     }
   }
 
   column {
     width = 33
-    instructions {}
+    instructions {
+    }
   }
 }
