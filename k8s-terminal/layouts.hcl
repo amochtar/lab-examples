@@ -8,14 +8,23 @@ resource "layout" "single_column" {
 resource "layout" "two_column" {
   column {
     tab "terminal" {
-      title  = "Terminal"
       target = resource.terminal.shell
+      title  = "Terminal"
     }
+
+    tab "service" {
+      target = resource.service.service
+      title  = "service"
+    }
+
+    width = "79%"
   }
 
   column {
-    width = 33
     instructions {
+      title = "Instructions"
     }
+
+    width = "21%"
   }
 }
